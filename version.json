@@ -1,9 +1,9 @@
 {
-  "latest_version": "5.4",
+  "latest_version": "5.5",
   "min_required_version": "4.0",
-  "direct_download_url": "https://github.com/sonitalove/khviruskiller/releases/download/5.4/KHVirusKiller_Installer_5.4.exe",
-  "sha256": "ea98f4bd419449b8703cadff4e084c79ccdcce77c0be6b59b317564ff52aa9b9",
-  "changelog_kh": "v5.4 Pro: ប៊ូតុង Reset PC (3h) ដោះសោរម៉ាស៊ីនដោយខ្លួនឯង & Auto Login, រក្សា License ក្នុង Windows",
+  "direct_download_url": "https://github.com/sonitalove/khviruskiller/releases/download/5.5/KHVirusKiller_Installer_5.5.exe",
+  "sha256": "295f33e327554a40facfc7e25e84b54606a8e551424a6bd4c31f766ff63e2f9f",
+  "changelog_kh": "v5.5 Pro:  Fast Update + Reset PC (3h)។",
   "v31_disabled": true,
   "v32_disabled": true,
   "v33_disabled": true,
@@ -12,6 +12,6 @@
   "v36_disabled": true,
   "disabled_versions": ["3.0", "3.1", "3.2", "3.3", "3.4", "3.5", "3.6"],
   "title_kh": "🔴 សេចក្តីជូនដំណឹងអាប់ដេត (Update Required)",
-  "message_kh": "⚠️ កម្មវិធី KHVirusKiller Version ចាស់ (v3.1, v3.2, v3.3, v3.4, v3.5, v3.6 ព្រមទាំង Version ចាស់ៗទាំងអស់) ត្រូវបានផ្អាកដំណើរការជាផ្លូវការ!\n\nសូមធ្វើការទាញយក និងដំឡើង KHVirusKiller v5.4 (Version ថ្មីបំផុត) ដើម្បីបន្តប្រើប្រាស់។",
+  "message_kh": "⚠️ កម្មវិធី KHVirusKiller Version ចាស់ (v3.1, v3.2, v3.3, v3.4, v3.5, v3.6 ព្រមទាំង Version ចាស់ៗទាំងអស់) ត្រូវបានផ្អាកដំណើរការជាផ្លូវការ!\n\nសូមធ្វើការទាញយក និងដំឡើង KHVirusKiller v5.5 (Version ថ្មីបំផុត - 83.5 MB & បើកលឿនជាងមុនខ្លាំង) ដើម្បីបន្តប្រើប្រាស់។",
   "download_url": "https://github.com/sonitalove/khviruskiller/releases/latest"
 }
