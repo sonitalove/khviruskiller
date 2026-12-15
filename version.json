@@ -1,9 +1,9 @@
 {
-  "latest_version": "5.10",
+  "latest_version": "5.11",
   "min_required_version": "4.0",
-  "direct_download_url": "https://github.com/sonitalove/khviruskiller/releases/download/5.10/KHVirusKiller_Installer_5.10.exe",
-  "sha256": "9af3de479d6454b7263010f6bf74b46b3c6f08e2bcddb16d5a760f2ef5b45b04",
-  "changelog_kh": "v5.10 Pro",
+  "direct_download_url": "https://github.com/sonitalove/khviruskiller/releases/download/5.11/KHVirusKiller_Installer_5.11.exe",
+  "sha256": "3a70e03fe0c90e3e90c3232198fbccf221d049f06831f434c0a8d1df32d8d52a",
+  "changelog_kh": "v5.11 Pro",
   "v31_disabled": true,
   "v32_disabled": true,
   "v33_disabled": true,
@@ -20,6 +20,6 @@
     "3.6"
   ],
   "title_kh": "🔴 សេចក្តីជូនដំណឹងអាប់ដេត (Update Required)",
-  "message_kh": "⚠️ កម្មវិធី KHVirusKiller Version ចាស់ (v3.1, v3.2, v3.3, v3.4, v3.5, v3.6 ព្រមទាំង Version ចាស់ៗទាំងអស់) ត្រូវបានផ្អាកដំណើរការជាផ្លូវការ!\n\nសូមធ្វើការទាញយក និងដំឡើង KHVirusKiller v5.10 (Version ថ្មីបំផុត - ជួសជុល Safe ADB Lock, ផ្ទៀង SHA-256 ការពារមេរោគ + ទប់ស្កាត់ Popup 0xc0000005) ដើម្បីបន្តប្រើប្រាស់។",
+  "message_kh": "⚠️ កម្មវិធី KHVirusKiller Version ចាស់ (v3.1, v3.2, v3.3, v3.4, v3.5, v3.6 ព្រមទាំង Version ចាស់ៗទាំងអស់) ត្រូវបានផ្អាកដំណើរការជាផ្លូវការ!\n\nសូមធ្វើការទាញយក និងដំឡើង KHVirusKiller v5.11 (Version ថ្មីបំផុត - ដោះស្រាយ 3uTools Port 5037, not installed for 0, Mobile Broadband, KH-Youtube exec-in & scrcpy) ដើម្បីបន្តប្រើប្រាស់។",
   "download_url": "https://github.com/sonitalove/khviruskiller/releases/latest"
 }
