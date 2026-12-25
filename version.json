@@ -1,11 +1,11 @@
 {
-  "latest_version": "5.12",
+  "latest_version": "5.13",
   "min_required_version": "4.0",
-  "direct_download_url": "https://github.com/sonitalove/khviruskiller/releases/download/5.12/KHVirusKiller_Installer_5.12.exe",
-  "sha256": "2e7ed4683b4e7a4d708359421ae26e39062efd70c864bec083369c08da5662c9",
+  "direct_download_url": "https://github.com/sonitalove/khviruskiller/releases/download/5.13/KHVirusKiller_Installer_5.13.exe",
+  "sha256": "e381260c48b8ea85cf0b642b580c30f1ac56aa4928785eff931e461759c76c0d",
   "kh_browser_url": "https://github.com/sonitalove/khviruskiller/releases/download/kh-browser-v1.0.0/KH-Browser_v1.0.0_Win64.zip",
   "kh_browser_sha256": "d0ec34d0abbd949995bd0f548a8ecf41fd1c9625af4c0ff9a2bb8c84e624de95",
-  "changelog_kh": "v5.12 Pro: ១) បន្ថែម Auto Read Info & Apps សម្រាប់ iPhone / iPad (គាំទ្រ iPhone 17/iPad + Battery Health & Cycles + Auto Fetch Real Icons + លុប App/Profile + Reboot iOS) ២) បន្ថែមប៊ូតុង 1-Click Auto Install KH-Browser (PC) ជាមួយប្រព័ន្ធការពារ) អាប់ដេត scrcpy v5.2 & adb 37.0.4 គាំទ្រ Samsung Android 17 ៤) ស្គាល់ Honor ជំនាន់ថ្មី (VID_339B) )",
+  "changelog_kh": "v5.13 Pro: ១) កែប្រព័ន្ធ Auto-Update Cache សម្រាប់ 1-Click KH-Browser (ផ្ទៀងផ្ទាត់ SHA-256 ជាមួយ Server ដោយស្វ័យប្រវត្តិ និងទាញយកជំនាន់ថ្មីជំនួស Cache ចាស់ភ្លាមៗ) ២) KH-Browser ថ្មីដូច Google Chrome ១០០% (Chrome Light Theme + Chrome SVG Icons + Tab Right-Click Menu + ជួសជុល YouTube 403 Download & AdBlock) ៣) Auto Read Info & Apps សម្រាប់ iPhone / iPad + Battery Health & Cycles + Auto Icons ៤) scrcpy v5.2 & adb 37.0.4 គាំទ្រ Samsung Android 17 + Honor VID_339B + Safe ADB Port 5039។",
   "v31_disabled": true,
   "v32_disabled": true,
   "v33_disabled": true,
@@ -22,6 +22,6 @@
     "3.6"
   ],
   "title_kh": "🔴 សេចក្តីជូនដំណឹងអាប់ដេត (Update Required)",
-  "message_kh": "⚠️ កម្មវិធី KHVirusKiller Version ចាស់ (v3.1, v3.2, v3.3, v3.4, v3.5, v3.6 ព្រមទាំង Version ចាស់ៗទាំងអស់) ត្រូវបានផ្អាកដំណើរការជាផ្លូវការ!\n\nសូមធ្វើការទាញយក និងដំឡើង KHVirusKiller v5.12 (Version ថ្មីបំផុត - Auto Read iPhone/iPad + Auto Icons, 1-Click KH-Browser PC, scrcpy v5.2 Android 17 & Safe ADB) ដើម្បីបន្តប្រើប្រាស់។",
+  "message_kh": "⚠️ កម្មវិធី KHVirusKiller Version ចាស់ (v3.1, v3.2, v3.3, v3.4, v3.5, v3.6 ព្រមទាំង Version ចាស់ៗទាំងអស់) ត្រូវបានផ្អាកដំណើរការជាផ្លូវការ!\n\nសូមធ្វើការទាញយក និងដំឡើង KHVirusKiller v5.13 (Version ថ្មីបំផុត - Smart Auto-Update 1-Click KH-Browser PC, Auto Read iPhone/iPad + Auto Icons, scrcpy v5.2 Android 17 & Safe ADB) ដើម្បីបន្តប្រើប្រាស់។",
   "download_url": "https://github.com/sonitalove/khviruskiller/releases/latest"
 }
