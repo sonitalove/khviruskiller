@@ -4,7 +4,7 @@
   "direct_download_url": "https://github.com/sonitalove/khviruskiller/releases/download/5.13/KHVirusKiller_Installer_5.13.exe",
   "sha256": "e381260c48b8ea85cf0b642b580c30f1ac56aa4928785eff931e461759c76c0d",
   "kh_browser_url": "https://github.com/sonitalove/khviruskiller/releases/download/kh-browser-v1.0.0/KH-Browser_v1.0.0_Win64.zip",
-  "kh_browser_sha256": "32d922ae31c85e05424293371e73b104aebb171a7661ac5b5bdbac84f3a759d1",
+  "kh_browser_sha256": "a2e81cea85b7abfbfb950b2214e16408a44ca963434cfb6fd1159661476c1f4b",
   "changelog_kh": "v5.13 Pro: ១) កែប្រព័ន្ធ Auto-Update Cache សម្រាប់ 1-Click KH-Browser (ផ្ទៀងផ្ទាត់ SHA-256 ជាមួយ Server ដោយស្វ័យប្រវត្តិ និងទាញយកជំនាន់ថ្មីជំនួស Cache ចាស់ភ្លាមៗ) ២) KH-Browser ថ្មីដូច Google Chrome ១០០% (Chrome Light Theme + Chrome SVG Icons + Tab Right-Click Menu + ជួសជុល YouTube 403 Download & AdBlock) ៣) Auto Read Info & Apps សម្រាប់ iPhone / iPad + Battery Health & Cycles + Auto Icons ៤) scrcpy v5.2 & adb 37.0.4 គាំទ្រ Samsung Android 17 + Honor VID_339B + Safe ADB Port 5039។",
   "v31_disabled": true,
   "v32_disabled": true,
